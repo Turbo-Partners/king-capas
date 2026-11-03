@@ -22,6 +22,7 @@
       "blocks": {
         "announcement_TQnmHJ": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Bem-vindo à nossa loja",
             "link": ""
@@ -30,7 +31,14 @@
         "announcement_khRAMk": {
           "type": "announcement",
           "settings": {
-            "text": "Desconto para primeira compra + Brindes KINGS",
+            "text": "BLACK KINGS 2026 - DESCONTOS DE ATÉ 15% OFF + BRINDES",
+            "link": ""
+          }
+        },
+        "announcement_MTFjjY": {
+          "type": "announcement",
+          "settings": {
+            "text": "🚚 Frete grátis para Todo Brasil",
             "link": ""
           }
         },
@@ -40,20 +48,13 @@
             "text": "Parcele em até 10x sem juros",
             "link": ""
           }
-        },
-        "announcement_MTFjjY": {
-          "type": "announcement",
-          "settings": {
-            "text": "🚚 Frete grátis para Sul e Sudeste",
-            "link": ""
-          }
         }
       },
       "block_order": [
         "announcement_TQnmHJ",
         "announcement_khRAMk",
-        "announcement_MFtJmM",
-        "announcement_MTFjjY"
+        "announcement_MTFjjY",
+        "announcement_MFtJmM"
       ],
       "name": "t:sections.announcement-bar.presets.name",
       "settings": {
