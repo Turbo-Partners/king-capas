@@ -156,6 +156,13 @@
       }
     },
     "content_for_index": [],
+    "blocks": {
+      "8857984110089213392": {
+        "type": "shopify://apps/hextom-sales-boost/blocks/usb-embeded-block/00e81c42-8ae7-4b0b-b43d-99393b885fc4",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_schemes": {
       "background-1": {
         "settings": {
