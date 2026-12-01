@@ -22,7 +22,6 @@
       "blocks": {
         "announcement_TQnmHJ": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "Bem-vindo à nossa loja",
             "link": ""
@@ -30,6 +29,7 @@
         },
         "announcement_khRAMk": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "BLACK KINGS 2026 - DESCONTO DE ATÉ 20% OFF + BRINDES",
             "link": ""
